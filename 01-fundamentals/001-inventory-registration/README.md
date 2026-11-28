@@ -45,11 +45,18 @@ The program must:
     Quantity: 25
     Price: 19.99
 
+
 ## How to Run
 
-1. Open the main.py file.
-2. Copy the code into the Programiz Python Online Compiler or another Python environment.
-3. Run the program to execute the automated tests.
+1. Ensure Python is installed on your computer.
+2. Open the project folder in Visual Studio Code.
+3. Open the integrated terminal.
+4. Run the following command:
+
+   python main.py
+
+The program will execute all four automated tests.
+
 
 ## Automated Testing
 
